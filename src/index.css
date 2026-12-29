@@ -293,7 +293,7 @@ html.lenis body {
 
 .subhero-smoke {
   position: absolute;
-  z-index: 1;
+  z-index: 3;
   inset: 0;
   overflow: hidden;
   pointer-events: none;
@@ -335,13 +335,13 @@ html.lenis body {
   height: min(54vh, 560px);
   border-radius: 50%;
   background:
-    radial-gradient(ellipse at 24% 58%, rgba(225, 228, 232, 0.2), transparent 42%),
-    radial-gradient(ellipse at 42% 38%, rgba(202, 207, 212, 0.14), transparent 50%),
-    radial-gradient(ellipse at 58% 68%, rgba(230, 232, 235, 0.18), transparent 45%),
-    radial-gradient(ellipse at 76% 42%, rgba(190, 196, 202, 0.14), transparent 48%),
-    radial-gradient(ellipse at 84% 72%, rgba(218, 221, 225, 0.12), transparent 40%);
+    radial-gradient(ellipse at 24% 58%, rgba(225, 228, 232, 0.27), transparent 42%),
+    radial-gradient(ellipse at 42% 38%, rgba(202, 207, 212, 0.2), transparent 50%),
+    radial-gradient(ellipse at 58% 68%, rgba(230, 232, 235, 0.24), transparent 45%),
+    radial-gradient(ellipse at 76% 42%, rgba(190, 196, 202, 0.2), transparent 48%),
+    radial-gradient(ellipse at 84% 72%, rgba(218, 221, 225, 0.18), transparent 40%);
   filter: url("#subhero-smoke-distortion") blur(22px);
-  opacity: 0.52;
+  opacity: 0.68;
   will-change: transform;
 }
 
