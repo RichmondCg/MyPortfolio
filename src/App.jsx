@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import gsap from "gsap";
 import Lenis from "lenis";
-import Hero from "./components/Hero.jsx";
+import SubHero from "./components/SubHero.jsx";
 import Works from "./components/Works.jsx";
 import AllWorks from "./components/AllWorks.jsx";
 import AboutMe from "./components/AboutMe.jsx";
@@ -149,7 +149,7 @@ function RouteMetadata() {
 function Home() {
   return (
     <div className="overflow-x-hidden bg-white font-mono text-black">
-      <Hero />
+      <SubHero />
       <Works />
       {/* <Testimonials /> */}
       <CoreSkills />

@@ -9,7 +9,7 @@ import { Link } from "react-router-dom";
 gsap.registerPlugin(ScrollTrigger);
 
 const GRID_AREAS =
-  '"nueva paps" "preparado preparado" "clinic smartfit" "irri sfads"';
+  '"primates paps" "nueva nueva" "clinic smartfit" "irri sfads"';
 
 function AllWorks() {
   const curtainRef = useRef(null);

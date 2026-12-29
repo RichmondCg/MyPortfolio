@@ -361,7 +361,7 @@ export default function Works() {
             gridTemplateColumns: "repeat(2, 1fr)",
             gridTemplateRows: "auto auto auto",
             gridTemplateAreas:
-              '"nueva paps" "preparado preparado" "clinic smartfit"',
+              '"primates paps" "nueva nueva" "clinic smartfit"',
             gap: "10rem 5rem",
             willChange: "transform",
           }}

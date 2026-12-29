@@ -277,3 +277,141 @@ html.lenis body {
 .animate-float-bounce {
   animation: float-bounce 2.4s ease-in-out infinite;
 }
+
+.subhero header nav .nav-link {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.subhero header nav .nav-link::after {
+  background: #fff;
+}
+
+.subhero header nav .nav-link:hover,
+.subhero header nav .nav-link.is-active {
+  color: #fff;
+}
+
+.subhero-smoke {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+.subhero-spotlight-image {
+  z-index: 0;
+  opacity: 0;
+  filter: brightness(2.4) saturate(1.2);
+  mask-image: radial-gradient(
+    circle var(--spotlight-radius, 220px) at var(--spotlight-x, 50%) var(--spotlight-y, 50%),
+    #000 0%,
+    rgba(0, 0, 0, 0.8) 42%,
+    transparent 100%
+  );
+  -webkit-mask-image: radial-gradient(
+    circle var(--spotlight-radius, 220px) at var(--spotlight-x, 50%) var(--spotlight-y, 50%),
+    #000 0%,
+    rgba(0, 0, 0, 0.8) 42%,
+    transparent 100%
+  );
+  transition: opacity 250ms ease;
+}
+
+.subhero.has-spotlight .subhero-spotlight-image {
+  opacity: 1;
+}
+
+@media (max-width: 639px) {
+  .subhero {
+    --spotlight-radius: 130px;
+  }
+}
+
+.subhero-smoke__cloud {
+  position: absolute;
+  width: min(74vw, 1000px);
+  height: min(54vh, 560px);
+  border-radius: 50%;
+  background:
+    radial-gradient(ellipse at 24% 58%, rgba(225, 228, 232, 0.2), transparent 42%),
+    radial-gradient(ellipse at 42% 38%, rgba(202, 207, 212, 0.14), transparent 50%),
+    radial-gradient(ellipse at 58% 68%, rgba(230, 232, 235, 0.18), transparent 45%),
+    radial-gradient(ellipse at 76% 42%, rgba(190, 196, 202, 0.14), transparent 48%),
+    radial-gradient(ellipse at 84% 72%, rgba(218, 221, 225, 0.12), transparent 40%);
+  filter: url("#subhero-smoke-distortion") blur(22px);
+  opacity: 0.52;
+  will-change: transform;
+}
+
+.subhero-smoke__cloud--one {
+  top: -18%;
+  left: -19%;
+  animation: subhero-smoke-drift-one 15s ease-in-out infinite alternate;
+}
+
+.subhero-smoke__cloud--two {
+  right: -28%;
+  bottom: -16%;
+  opacity: 0.4;
+  animation: subhero-smoke-drift-two 19s ease-in-out infinite alternate;
+}
+
+.subhero-smoke__cloud--three {
+  top: 24%;
+  left: 18%;
+  opacity: 0.32;
+  animation: subhero-smoke-drift-three 13s ease-in-out infinite alternate;
+}
+
+.subhero-smoke__cloud--four {
+  right: 4%;
+  bottom: 18%;
+  width: min(46vw, 620px);
+  height: min(36vh, 380px);
+  opacity: 0.3;
+  animation: subhero-smoke-drift-four 17s ease-in-out infinite alternate;
+}
+
+@keyframes subhero-smoke-drift-one {
+  from {
+    transform: translate3d(-13%, 8%, 0) scale(0.78) rotate(-8deg);
+  }
+  to {
+    transform: translate3d(15%, -11%, 0) scale(1.12) rotate(6deg);
+  }
+}
+
+@keyframes subhero-smoke-drift-two {
+  from {
+    transform: translate3d(12%, 5%, 0) scale(0.82) rotate(7deg);
+  }
+  to {
+    transform: translate3d(-16%, -14%, 0) scale(1.12) rotate(-6deg);
+  }
+}
+
+@keyframes subhero-smoke-drift-three {
+  from {
+    transform: translate3d(-15%, 12%, 0) scale(0.7) rotate(5deg);
+  }
+  to {
+    transform: translate3d(14%, -16%, 0) scale(1.18) rotate(-8deg);
+  }
+}
+
+@keyframes subhero-smoke-drift-four {
+  from {
+    transform: translate3d(12%, 8%, 0) scale(0.75) rotate(-5deg);
+  }
+  to {
+    transform: translate3d(-18%, -12%, 0) scale(1.2) rotate(9deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .subhero-smoke__cloud {
+    animation: none;
+  }
+}

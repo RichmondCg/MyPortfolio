@@ -1,6 +1,6 @@
 import nuevaImg from "../assets/projects/nueva.webp";
 import papsImg from "../assets/projects/paps.webp";
-import prepImg from "../assets/projects/prep.webp";
+import primatesImg from "../assets/projects/primates.webp";
 import clinicImg from "../assets/projects/clinic.webp";
 import fitImg from "../assets/projects/fit.webp";
 import irriImg from "../assets/projects/irri.webp";
@@ -8,30 +8,30 @@ import sfadsImg from "../assets/projects/sfads-v2.webp";
 
 export const projects = [
   {
-    id: "nueva",
-    title: "Nueva Insights Website",
-    tagline: "UI/UX Design // Development",
-    image: nuevaImg,
-    link: "/works/nueva",
-    area: "nueva",
+    id: "primates",
+    title: "TaxoPrimate - Primate Guessing Game",
+    tagline: "Mobile Development // Game & Educational Design",
+    image: primatesImg,
+    link: "/works/primates",
+    area: "primates",
     aspect: "4 / 3",
-    parallax: 80,
-    bottomToMiddle: true,
+    parallax: 60,
+    bottomToMiddle: false,
     caseStudy: {
-      category: "Digital strategy",
+      category: "Educational game",
       year: "2026",
-      role: "Design, Development",
-      duration: "6 weeks",
-      goal: "Turn a service business into a clear, credible first conversation.",
+      role: "Mobile Development, Game Design",
+      duration: "4 weeks",
+      goal: "Make primate taxonomy fun and approachable for young learners.",
       story:
-        "Nueva Insights needed a website that could explain a broad set of SEO and social media services without making visitors work for the answer. The experience moves from signal to proof to a simple next step.",
+        "Learning primate classification can feel abstract. TaxoPrimate turns it into a playful guessing experience where each clue reveals relationships in a living family tree.",
       approach: [
-        "A sharp editorial hierarchy makes the offer legible in seconds.",
-        "Case-study moments bring evidence closer to the decision point.",
-        "Small motion cues create confidence without competing with the message.",
+        "The guessing loop teaches taxonomy through discovery rather than memorization.",
+        "A visual family tree reveals relationships and narrows candidates after every guess.",
+        "Kid-friendly clues, art, audio, and animations keep the experience approachable.",
       ],
       outcome:
-        "A focused digital front door for turning curiosity into qualified conversations.",
+        "A complete offline mobile game with 27 primate levels, persistent progress, an interactive family tree, and a collectible gallery.",
     },
   },
 
@@ -64,30 +64,30 @@ export const projects = [
   },
 
   {
-    id: "preparado",
-    title: "Preparado AI - Job Tracking Platform",
-    tagline: "Full-stack Development // System Architecture",
-    image: prepImg,
-    link: "/works/preparado",
-    area: "preparado",
+    id: "nueva",
+    title: "Nueva Insights Website",
+    tagline: "UI/UX Design // Development",
+    image: nuevaImg,
+    link: "/works/nueva",
+    area: "nueva",
     aspect: "16 / 8",
-    parallax: 60,
-    bottomToMiddle: false,
+    parallax: 80,
+    bottomToMiddle: true,
     caseStudy: {
-      category: "AI product",
+      category: "Digital strategy",
       year: "2026",
-      role: "Full-stack Development, System Architect",
-      duration: "2 weeks",
-      goal: "Replace the scattered job hunt with one calm, useful workspace.",
+      role: "Design, Development",
+      duration: "8 weeks",
+      goal: "Turn a service business into a clear, credible first conversation.",
       story:
-        "Job seekers were saving links, rewriting notes, and losing the thread between applications. Preparado turns a job link into an actionable starting point, then keeps the story of each application together.",
+        "Nueva Insights needed a website that could explain a broad set of SEO and social media services without making visitors work for the answer. The experience moves from signal to proof to a simple next step.",
       approach: [
-        "AI analysis is presented as a conversation starter, not a black box.",
-        "The dashboard prioritizes momentum: what needs attention now is obvious.",
-        "Progress states and lightweight feedback make the process feel finite.",
+        "A sharp editorial hierarchy makes the offer legible in seconds.",
+        "Case-study moments bring evidence closer to the decision point.",
+        "Small motion cues create confidence without competing with the message.",
       ],
       outcome:
-        "A practical job-tracking platform that gives candidates their focus back.",
+        "A focused digital front door for turning curiosity into qualified conversations.",
     },
   },
 
