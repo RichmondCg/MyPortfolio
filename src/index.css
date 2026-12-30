@@ -410,6 +410,21 @@ html.lenis body {
   }
 }
 
+@media (hover: none), (pointer: coarse) {
+  .subhero-spotlight-image {
+    display: none;
+  }
+
+  .subhero-smoke__cloud {
+    filter: blur(16px);
+  }
+
+  .subhero-smoke__cloud--three,
+  .subhero-smoke__cloud--four {
+    display: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .subhero-smoke__cloud {
     animation: none;
